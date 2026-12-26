@@ -1,0 +1,9 @@
+/home/arioolnn/LKS/SMECONERestaurant/SMECONERestaurant/obj/Debug/SMECONERestaurant.csproj.AssemblyReference.cache
+/home/arioolnn/LKS/SMECONERestaurant/SMECONERestaurant/obj/Debug/SMECONERestaurant.Properties.Resources.resources
+/home/arioolnn/LKS/SMECONERestaurant/SMECONERestaurant/obj/Debug/SMECONERestaurant.csproj.GenerateResource.cache
+/home/arioolnn/LKS/SMECONERestaurant/SMECONERestaurant/obj/Debug/SMECONERestaurant.csproj.CoreCompileInputs.cache
+/home/arioolnn/LKS/SMECONERestaurant/SMECONERestaurant/obj/Debug/SMECONERestaurant.exe
+/home/arioolnn/LKS/SMECONERestaurant/SMECONERestaurant/obj/Debug/SMECONERestaurant.pdb
+/home/arioolnn/LKS/SMECONERestaurant/SMECONERestaurant/bin/Debug/SMECONERestaurant.exe.config
+/home/arioolnn/LKS/SMECONERestaurant/SMECONERestaurant/bin/Debug/SMECONERestaurant.exe
+/home/arioolnn/LKS/SMECONERestaurant/SMECONERestaurant/bin/Debug/SMECONERestaurant.pdb
